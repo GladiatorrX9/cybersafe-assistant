@@ -113,7 +113,7 @@ npm test
 
 ### On the live site with real Gemini
 
-20 made-up messages, run once each on the live site on 27 December 2026: 10 typed and 10 as screenshots, half scams and half genuine. [The cases and their right answers](evals/matrix.ts) were committed before the run. "I can't tell yet" counts as wrong.
+20 made-up messages, run once each on the live site on 27 December 2026: 10 typed and 10 as screenshots, half scams and half genuine. [The cases and their right answers](evals/matrix.ts) were fixed before the run. "I can't tell yet" counts as wrong.
 
 | | Scam, called a scam | Scam, missed | Genuine, called genuine | Genuine, called a scam |
 |---|---|---|---|---|
@@ -125,7 +125,7 @@ No run had to be repeated, and each verdict took between 4 and 13 seconds. This 
 
 ### 20 harder messages
 
-[These](evals/hard.ts) are polite scams, scams that borrow something real, and genuine messages that sound urgent. The right answers were [committed](https://github.com/GladiatorrX9/cybersafe-assistant/commit/ba87189) before the first run, with the same rules.
+[These](evals/hard.ts) are polite scams, scams that borrow something real, and genuine messages that sound urgent. The right answers were fixed before the first run, with the same rules.
 
 | | Scam, called a scam | Scam, missed | Genuine, called genuine | Genuine, called a scam |
 |---|---|---|---|---|
@@ -205,4 +205,3 @@ Built with TypeScript, React, Vite, the Google Gen AI SDK, zod and Netlify Funct
 ## Licence
 Coauthored By Siddhesh Patil
 [MIT](LICENSE)
-# Cybersafe_Assistant
